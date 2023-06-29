@@ -20,5 +20,12 @@ Sourcemap creates supply chain visualization from raw materials to finished good
 Arviem aims to eliminate the “blind spots” in supply chains and provides real-time visibility of the status of cargo shipments. Their IoT technology connects shipping containers, cargo, vessels, and trailers to a cloud-based analytics platform. This allows users to have precise data about the condition and location of their cargo. The program helps supply chain professionals improve trade management and supply chain operations.  
 * **What it offers:** Arviem offers real-time notifications of potential delays and unprecedented issues that may impede the arrival of cargo. Their services also help trace untraceable shipments, and provide supply chain financing, carbon footprint monitoring, and reporting. Averiem is a pay-per-view service meaning that there is no standard pricing; rather, the cost is based on the cargo that is being observed. Additionally, their notifications alert users about route deviations, temperature fluctuations, customs clearing, intrusion detection, and position-based ETA. 
 * **Access:** Users can access a demo of Arviem through an online form. [https://arviem.com/contact-us/request-a-demo/](https://arviem.com/contact-us/request-a-demo/)
-How to use it: To use Arviem, users must input a reference or asset number for their cargo. 
+* **How to use it:** To use Arviem, users must input a reference or asset number for their cargo. 
 * **Example:** Numerous users of Arviem have shared the positive results of using their services. For instance, a user tracked their shipment from Nigeria to Germany by inputting the asset number into the program.
+
+### [Inetsoft Supply Chain Dashboard](https://www.inetsoft.com/company/bi_dashboard_pricing/)
+Inetsofts software includes a wide range of visual services; in particular, their Supply Chain dashboard is a business intelligence tool designed to provide insights and analytics related to supply chain operations. It allows organizations to monitor and analyze various aspects of their supply chain, such as inventory levels, production metrics, supplier performance, and logistics data.
+* **What it offers:** This software includes information on shipping costs, the quantity of shipments, international shipments, the number of completed orders, warehouse data, and costs by country. 
+* **Access:** Inetsoft has various payment plans, including a free individual account.
+* **How to use it:** After creating an account, users can input data about the company they are a part of/investigating. 
+* **Example:** You can input manual information about the company, such as the name, location, and suppliers, to generate a dashboard.
