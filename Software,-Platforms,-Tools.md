@@ -29,3 +29,5 @@ Inetsofts software includes a wide range of visual services; in particular, thei
 * **Access:** Inetsoft has various payment plans, including a free individual account.
 * **How to use it:** After creating an account, users can input data about the company they are a part of/investigating. 
 * **Example:** You can input manual information about the company, such as the name, location, and suppliers, to generate a dashboard.
+
+## Professional L/SC: 
