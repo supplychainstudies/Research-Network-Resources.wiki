@@ -54,19 +54,45 @@ Cambridge Intelligence for Supply Chain Visualization offers graph and timeline 
 * **How to use it:** Tableau has multiple videos explaining how to get the most out of their software. First, users must go to Tableau’s homepage to select Create; from there, they may choose to make a new project, workbook, or flow. Then they will be prompted to upload relevant data via files or Google Drive. From there, Tableau will generate dashboards and visuals that can be customized. [https://www.tableau.com/learn/training](https://www.tableau.com/learn/training)
 * **Example:** Many companies, including Whole Foods, Verizon, and CVS, use Tableau for various reasons. For instance, Whole Foods utilizes the software as a platform that executives, store leaders, and frontline staff can access for a uniform view of financial, operations, and performance data. 
 
-###[E2Open](https://www.e2open.com/)
+### [E2Open](https://www.e2open.com/)
  E2Open is a cloud-based platform that helps companies connect their manufacturing, logistics, and distribution partners. The software provides real-time information for better decision-making and efficient responses. E2 Open can also be helpful in understanding the supply chain through its online e-books that explain the importance of shipping options and technology. 
 * **What it offers:** In regards to logistics, E2 Open includes transportation movement to monitor the movement of goods and equipment management to help with container handling in ports. For supply data, E2 Open has risk, quality management, and forecasting to increase productivity. Additionally, the company offers paid training courses to help users screen suppliers, fill out customs forms, and cut costs.
 * **Access:** A demo can be requested via their online form. [https://www.e2open.com/contact-us/](https://www.e2open.com/contact-us/)
 * **How to use it:** Users must upload data about their business, such as business analytics, inventory, and manufacturing. The software then creates a multi-tier trading partner network. 
 * **Example:** Coca-Cola consolidated used E2 Open to monitor their supply chain by interfacing with the ordering system, carriers, and distribution. The company’s director of Logistics indicates that E2 Open’s real-time information is critical to addressing issues in a timely manner.  
 
-###[]()
+### [Magaya](https://www.magaya.com/magaya-supply-chain/)
+Magaya is a software company that offers supply chain management solutions. It provides businesses with tools to improve efficiency and invisibility in their logistics operations.
+What it offers: Magaya offers shipping/freight management, warehouse management, and productivity data. This software can be used for shipments, such as creating bills of lading, commerce quotations, and filling trade documents.
+* **What it offers:** Magaya offers shipping/freight management, warehouse management, and productivity data. This software can be used for shipments, such as creating bills of lading, commerce quotations, and filling trade documents.
+* **Access:** A demo can be requested through this online form. [https://info.magaya.com/request-a-demo/](https://info.magaya.com/request-a-demo/) 
+* **How to use it:** Magaya created multiple resources that demonstrate how to use their software, such as, [https://www.youtube.com/watch?v=VRfFNwq0KYU](https://www.youtube.com/watch?v=VRfFNwq0KYU), and [https://www.youtube.com/watch?v=VRfFNwq0KYU].(https://www.youtube.com/watch?v=VRfFNwq0KYU)
+
+* **Example:** 
+
+### []()
 * **What it offers:**
 * **Access:**
 * **How to use it:** 
 * **Example:** 
 
+### []()
+* **What it offers:**
+* **Access:**
+* **How to use it:** 
+* **Example:**
+
+### []()
+* **What it offers:**
+* **Access:**
+* **How to use it:** 
+* **Example:** 
+
+### []()
+* **What it offers:**
+* **Access:**
+* **How to use it:** 
+* **Example:**  
 
 
 
