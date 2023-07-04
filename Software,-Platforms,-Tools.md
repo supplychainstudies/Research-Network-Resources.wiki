@@ -42,7 +42,7 @@ The Panjiva platform provides users or companies with data, analytics, and resea
 ### [Cambridge Intelligence](https://cambridge-intelligence.com/use-cases/supply-chain/)
 Cambridge Intelligence for Supply Chain Visualization offers graph and timeline visualization to help uncover bottlenecks. Their visual maps unveil patterns and supply chain inefficiencies and highlight areas of concern. 
 * **What it offers:** This program provides real-time data that streams from sensors, checkpoints, and scanners. Cambridge Intelligence for Supply Chain Visualization also includes a database of thousands of businesses, using various criteria to find potential supply chain partnerships. The software generates various supply chain models such as continuous flow, Fast chain, and efficient chain models.
-* **Access:** Users can request a free trial of the program at [https://cambridge-intelligence.com/try/](https://cambridge-intelligence.com/try/)
+* **Access:** Users can request a free trial of the program at [https://cambridge-intelligence.com/try/](https://cambridge-intelligence.com/try/).
 * **How to use it:** Users can input information about the company, suppliers, buyers, and other relevant information to generate supply chain maps and models. 
 * **Example:**  The company offers an example of its supply chain visualization. Their map demonstrates a network of energy pipelines routed across Europe. They indicate that this information is useful in identifying the shortest paths of electrical pipelines. 
 
