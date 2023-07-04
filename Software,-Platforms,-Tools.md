@@ -50,10 +50,9 @@ Cambridge Intelligence for Supply Chain Visualization offers graph and timeline 
 ### [Tableau](https://www.tableau.com/)
  Tableau is an interactive data visualization software company. Their visuals are customized to users' needs, such as financial, manufacturing, and distribution analytics. In regard to the supply chain, Tableau aims to help companies achieve efficient and sustainable decisions. 
 * **What it offers:** Tableau includes various functions that can be helpful in visualizing supply chains, such as shipment logistics, sales, and inventory. Additionally, Tableau’s latest program emphasizes its AI tool that can be used to make predictions, risk assessments, and come up with solutions. 
-
-* **Access:**
-* **How to use it:** 
-* **Example:** 
+* **Access:** Tableau offers a range of subscription plans ranging from $15-$140 USD and a free trial. The company also has a free Tableau public platform with limited features. 
+* **How to use it:** Tableau has multiple videos explaining how to get the most out of their software. First, users must go to Tableau’s homepage to select Create; from there, they may choose to make a new project, workbook, or flow. Then they will be prompted to upload relevant data via files or Google Drive. From there, Tableau will generate dashboards and visuals that can be customized. [https://www.tableau.com/learn/training].(https://www.tableau.com/learn/training)
+* **Example:** Many companies, including Whole Foods, Verizon, and CVS, use Tableau for various reasons. For instance, Wholefoods utilizes the software as a platform that executives, store leaders, and frontline staff can access for a uniform view of financial, operations, and performance data. 
 
 ###[]()
 * **What it offers:**
