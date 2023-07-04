@@ -33,12 +33,18 @@ Inetsofts software includes a wide range of visual services; in particular, thei
 ## Professional L/SC: 
 
 ### [Panjiva](https://www.spglobal.com/marketintelligence/en/solutions/panjiva-supply-chain-intelligence)
- The Panjiva platform provides users or companies with data, analytics, and research to better understand global trade. The program is designed to aid corporations in gaining knowledge about their customers or competitors through detailed reports illustrating trading partners, shipments, and partnerships. 
-* **What it offers:** This software includes information on shipping costs, the quantity of shipments, international shipments, the number of completed orders, warehouse data, and costs by country. 
-* **Access:** Inetsoft has various payment plans, including a free individual account.
-* **How to use it:** After creating an account, users can input data about the company they are a part of/investigating.
-* **Example:** You can input manual information about the company, such as the name, location, and suppliers, to generate a dashboard.
+The Panjiva platform provides users or companies with data, analytics, and research to better understand global trade. The program is designed to aid corporations in gaining knowledge about their customers or competitors through detailed reports illustrating trading partners, shipments, and partnerships. 
+* **What it offers:** Panjiva offers shipment reports that can be filtered according to date range, country or port location. The tools in this software also consist of direct contact information to suppliers/potential buyers, bills of lading, and consignee reports.  
+* **Access:** To access Panjiva, a request form for a demo must be submitted. The form requires basic contact information.[https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html](https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html)
+* **How to use it:**  On the main search page titled “Search global trade data,” users can input a particular product or company they are interested in observing. These searches can be refined according to the country and export or import records. 
+* **Example:** In a company video, Panjiva encouraged users to utilize their software to navigate potential risks in their supply chain throughout the COVID pandemic. The video demonstrates a Panjiva project specialist using the advanced search feature to investigate companies near Wuhan and China that may be affected by the pandemic. The results allow an understanding of the potential setbacks and risks as the suppliers were close to an area severely affected by the pandemic. 
 
+### [Cambridge Intelligence](https://cambridge-intelligence.com/use-cases/supply-chain/)
+Cambridge Intelligence for Supply Chain Visualization offers graph and timeline visualization to help uncover bottlenecks. Their visual maps unveil patterns and supply chain inefficiencies and highlight areas of concern. 
+* **What it offers:** This program provides real-time data that streams from sensors, checkpoints, and scanners. Cambridge Intelligence for Supply Chain Visualization also includes a database of thousands of businesses, using various criteria to find potential supply chain partnerships. The software generates various supply chain models such as continuous flow, Fast chain, and efficient chain models.
+* **Access:** Users can request a free trial of the program at [https://cambridge-intelligence.com/try/](https://cambridge-intelligence.com/try/)
+* **How to use it:** Users can input information about the company, suppliers, buyers, and other relevant information to generate supply chain maps and models. 
+* **Example:**  The company offers an example of its supply chain visualization. Their map demonstrates a network of energy pipelines routed across Europe. They indicate that this information is useful in identifying the shortest paths of electrical pipelines. 
 
 
 
