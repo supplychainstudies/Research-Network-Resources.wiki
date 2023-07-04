@@ -46,6 +46,29 @@ Cambridge Intelligence for Supply Chain Visualization offers graph and timeline 
 * **How to use it:** Users can input information about the company, suppliers, buyers, and other relevant information to generate supply chain maps and models. 
 * **Example:**  The company offers an example of its supply chain visualization. Their map demonstrates a network of energy pipelines routed across Europe. They indicate that this information is useful in identifying the shortest paths of electrical pipelines. 
 
+###[Tableau](https://www.tableau.com/)
+ Tableau is an interactive data visualization software company. Their visuals are customized to users' needs, such as financial, manufacturing, and distribution analytics. In regard to the supply chain, Tableau aims to help companies achieve efficient and sustainable decisions. 
+* **What it offers:** Tableau includes various functions that can be helpful in visualizing supply chains, such as shipment logistics, sales, and inventory. Additionally, Tableau’s latest program emphasizes its AI tool that can be used to make predictions, risk assessments, and come up with solutions. 
+
+* **Access:**
+* **How to use it:** 
+* **Example:** 
+
+###[]()
+* **What it offers:**
+* **Access:**
+* **How to use it:** 
+* **Example:** 
+
+###[]()
+* **What it offers:**
+* **Access:**
+* **How to use it:** 
+* **Example:** 
+
+
+
+
 
 
 
