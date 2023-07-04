@@ -31,3 +31,17 @@ Inetsofts software includes a wide range of visual services; in particular, thei
 * **Example:** You can input manual information about the company, such as the name, location, and suppliers, to generate a dashboard.
 
 ## Professional L/SC: 
+
+### [Panjiva](https://www.spglobal.com/marketintelligence/en/solutions/panjiva-supply-chain-intelligence)
+ The Panjiva platform provides users or companies with data, analytics, and research to better understand global trade. The program is designed to aid corporations in gaining knowledge about their customers or competitors through detailed reports illustrating trading partners, shipments, and partnerships. 
+* **What it offers:** This software includes information on shipping costs, the quantity of shipments, international shipments, the number of completed orders, warehouse data, and costs by country. 
+* **Access:** Inetsoft has various payment plans, including a free individual account.
+* **How to use it:** After creating an account, users can input data about the company they are a part of/investigating.
+* **Example:** You can input manual information about the company, such as the name, location, and suppliers, to generate a dashboard.
+
+
+
+
+
+
+
