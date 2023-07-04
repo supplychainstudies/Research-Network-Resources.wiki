@@ -35,7 +35,8 @@ Inetsofts software includes a wide range of visual services; in particular, thei
 ### [Panjiva](https://www.spglobal.com/marketintelligence/en/solutions/panjiva-supply-chain-intelligence)
 The Panjiva platform provides users or companies with data, analytics, and research to better understand global trade. The program is designed to aid corporations in gaining knowledge about their customers or competitors through detailed reports illustrating trading partners, shipments, and partnerships. 
 * **What it offers:** Panjiva offers shipment reports that can be filtered according to date range, country or port location. The tools in this software also consist of direct contact information to suppliers/potential buyers, bills of lading, and consignee reports.  
-* **Access:** To access Panjiva, a request form for a demo must be submitted. The form requires basic contact information.[https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request. html](https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html)
+* **Access:** To access Panjiva, a request form for a demo must be submitted. The form requires basic contact information. 
+ [https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html](https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html)
 * **How to use it:**  On the main search page titled “Search global trade data,” users can input a particular product or company they are interested in observing. These searches can be refined according to the country and export or import records. 
 * **Example:** In a company video, Panjiva encouraged users to utilize their software to navigate potential risks in their supply chain throughout the COVID pandemic. The video demonstrates a Panjiva project specialist using the advanced search feature to investigate companies near Wuhan and China that may be affected by the pandemic. The results allow an understanding of the potential setbacks and risks as the suppliers were close to an area severely affected by the pandemic. 
 
@@ -46,7 +47,7 @@ Cambridge Intelligence for Supply Chain Visualization offers graph and timeline 
 * **How to use it:** Users can input information about the company, suppliers, buyers, and other relevant information to generate supply chain maps and models. 
 * **Example:**  The company offers an example of its supply chain visualization. Their map demonstrates a network of energy pipelines routed across Europe. They indicate that this information is useful in identifying the shortest paths of electrical pipelines. 
 
-###[Tableau](https://www.tableau.com/)
+### [Tableau](https://www.tableau.com/)
  Tableau is an interactive data visualization software company. Their visuals are customized to users' needs, such as financial, manufacturing, and distribution analytics. In regard to the supply chain, Tableau aims to help companies achieve efficient and sustainable decisions. 
 * **What it offers:** Tableau includes various functions that can be helpful in visualizing supply chains, such as shipment logistics, sales, and inventory. Additionally, Tableau’s latest program emphasizes its AI tool that can be used to make predictions, risk assessments, and come up with solutions. 
 
