@@ -20,14 +20,14 @@ Sourcemap creates supply chain visualization from raw materials to finished good
 Arviem aims to eliminate the “blind spots” in supply chains and provides real-time visibility of the status of cargo shipments. Their IoT technology connects shipping containers, cargo, vessels, and trailers to a cloud-based analytics platform. This allows users to have precise data about the condition and location of their cargo. The program helps supply chain professionals improve trade management and supply chain operations.  
 * **What it offers:** Arviem offers real-time notifications of potential delays and unprecedented issues that may impede the arrival of cargo. Their services also help trace untraceable shipments, and provide supply chain financing, carbon footprint monitoring, and reporting. Averiem is a pay-per-view service meaning that there is no standard pricing; rather, the cost is based on the cargo that is being observed. Additionally, their notifications alert users about route deviations, temperature fluctuations, customs clearing, intrusion detection, and position-based ETA. 
 * **Access:** Users can access a demo of Arviem through an online form. [https://arviem.com/contact-us/request-a-demo/](https://arviem.com/contact-us/request-a-demo/)
-* **How to use it:** To use Arviem, users must input a reference or asset number for their cargo. 
+* **Usage:** To use Arviem, users must input a reference or asset number for their cargo. 
 * **Example:** Numerous users of Arviem have shared the positive results of using their services. For instance, a user tracked their shipment from Nigeria to Germany by inputting the asset number into the program.
 
 ### [Inetsoft Supply Chain Dashboard](https://www.inetsoft.com/company/bi_dashboard_pricing/)
 Inetsofts software includes a wide range of visual services; in particular, their Supply Chain dashboard is a business intelligence tool designed to provide insights and analytics related to supply chain operations. It allows organizations to monitor and analyze various aspects of their supply chain, such as inventory levels, production metrics, supplier performance, and logistics data.
 * **What it offers:** This software includes information on shipping costs, the quantity of shipments, international shipments, the number of completed orders, warehouse data, and costs by country. 
 * **Access:** Inetsoft has various payment plans, including a free individual account.
-* **How to use it:** After creating an account, users can input data about the company they are a part of/investigating. 
+* **Usage:** After creating an account, users can input data about the company they are a part of/investigating. 
 * **Example:** You can input manual information about the company, such as the name, location, and suppliers, to generate a dashboard.
 
 ## Professional L/SC: 
@@ -37,28 +37,28 @@ The Panjiva platform provides users or companies with data, analytics, and resea
 * **What it offers:** Panjiva offers shipment reports that can be filtered according to date range, country or port location. The tools in this software also consist of direct contact information to suppliers/potential buyers, bills of lading, and consignee reports.  
 * **Access:** To access Panjiva, a request form for a demo must be submitted. The form requires basic contact information. 
  [https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html](https://pages.marketintelligence.spglobal.com/Panjiva-Demo-Request.html)
-* **How to use it:**  On the main search page titled “Search global trade data,” users can input a particular product or company they are interested in observing. These searches can be refined according to the country and export or import records. 
+* **Usage:**  On the main search page titled “Search global trade data,” users can input a particular product or company they are interested in observing. These searches can be refined according to the country and export or import records. 
 * **Example:** In a company video, Panjiva encouraged users to utilize their software to navigate potential risks in their supply chain throughout the COVID pandemic. The video demonstrates a Panjiva project specialist using the advanced search feature to investigate companies near Wuhan and China that may be affected by the pandemic. The results allow an understanding of the potential setbacks and risks as the suppliers were close to an area severely affected by the pandemic. 
 
 ### [Cambridge Intelligence](https://cambridge-intelligence.com/use-cases/supply-chain/)
 Cambridge Intelligence for Supply Chain Visualization offers graph and timeline visualization to help uncover bottlenecks. Their visual maps unveil patterns and supply chain inefficiencies and highlight areas of concern. 
 * **What it offers:** This program provides real-time data that streams from sensors, checkpoints, and scanners. Cambridge Intelligence for Supply Chain Visualization also includes a database of thousands of businesses, using various criteria to find potential supply chain partnerships. The software generates various supply chain models such as continuous flow, Fast chain, and efficient chain models.
 * **Access:** Users can request a free trial of the program at [https://cambridge-intelligence.com/try/](https://cambridge-intelligence.com/try/).
-* **How to use it:** Users can input information about the company, suppliers, buyers, and other relevant information to generate supply chain maps and models. 
+* **Usage:** Users can input information about the company, suppliers, buyers, and other relevant information to generate supply chain maps and models. 
 * **Example:**  The company offers an example of its supply chain visualization. Their map demonstrates a network of energy pipelines routed across Europe. They indicate that this information is useful in identifying the shortest paths of electrical pipelines. 
 
 ### [Tableau](https://www.tableau.com/)
  Tableau is an interactive data visualization software company. Their visuals are customized to users' needs, such as financial, manufacturing, and distribution analytics. In regard to the supply chain, Tableau aims to help companies achieve efficient and sustainable decisions. 
 * **What it offers:** Tableau includes various functions that can be helpful in visualizing supply chains, such as shipment logistics, sales, and inventory. Additionally, Tableau’s latest program emphasizes its AI tool that can be used to make predictions, risk assessments, and come up with solutions. 
 * **Access:** Tableau offers a range of subscription plans ranging from $15-$140 USD and a free trial. The company also has a free Tableau public platform with limited features. 
-* **How to use it:** Tableau has multiple videos explaining how to get the most out of their software. First, users must go to Tableau’s homepage to select Create; from there, they may choose to make a new project, workbook, or flow. Then they will be prompted to upload relevant data via files or Google Drive. From there, Tableau will generate dashboards and visuals that can be customized. [https://www.tableau.com/learn/training](https://www.tableau.com/learn/training)
+* **Usage:** Tableau has multiple videos explaining how to get the most out of their software. First, users must go to Tableau’s homepage to select Create; from there, they may choose to make a new project, workbook, or flow. Then they will be prompted to upload relevant data via files or Google Drive. From there, Tableau will generate dashboards and visuals that can be customized. [https://www.tableau.com/learn/training](https://www.tableau.com/learn/training)
 * **Example:** Many companies, including Whole Foods, Verizon, and CVS, use Tableau for various reasons. For instance, Whole Foods utilizes the software as a platform that executives, store leaders, and frontline staff can access for a uniform view of financial, operations, and performance data. 
 
 ### [E2Open](https://www.e2open.com/)
  E2Open is a cloud-based platform that helps companies connect their manufacturing, logistics, and distribution partners. The software provides real-time information for better decision-making and efficient responses. E2 Open can also be helpful in understanding the supply chain through its online e-books that explain the importance of shipping options and technology. 
 * **What it offers:** In regards to logistics, E2 Open includes transportation movement to monitor the movement of goods and equipment management to help with container handling in ports. For supply data, E2 Open has risk, quality management, and forecasting to increase productivity. Additionally, the company offers paid training courses to help users screen suppliers, fill out customs forms, and cut costs.
 * **Access:** A demo can be requested via their online form. [https://www.e2open.com/contact-us/](https://www.e2open.com/contact-us/)
-* **How to use it:** Users must upload data about their business, such as business analytics, inventory, and manufacturing. The software then creates a multi-tier trading partner network. 
+* **Usage:** Users must upload data about their business, such as business analytics, inventory, and manufacturing. The software then creates a multi-tier trading partner network. 
 * **Example:** Coca-Cola consolidated used E2 Open to monitor their supply chain by interfacing with the ordering system, carriers, and distribution. The company’s director of Logistics indicates that E2 Open’s real-time information is critical to addressing issues in a timely manner.  
 
 ### [Magaya](https://www.magaya.com/magaya-supply-chain/)
@@ -66,42 +66,42 @@ Magaya is a software company that offers supply chain management solutions. It p
 What it offers: Magaya offers shipping/freight management, warehouse management, and productivity data. This software can be used for shipments, such as creating bills of lading, commerce quotations, and filling trade documents.
 * **What it offers:** Magaya offers shipping/freight management, warehouse management, and productivity data. This software can be used for shipments, such as creating bills of lading, commerce quotations, and filling trade documents.
 * **Access:** A demo can be requested through this online form. [https://info.magaya.com/request-a-demo/](https://info.magaya.com/request-a-demo/) 
-* **How to use it:** Magaya created multiple resources that demonstrate how to use their software, such as, [https://www.youtube.com/watch?v=VRfFNwq0KYU](https://www.youtube.com/watch?v=VRfFNwq0KYU), and [https://www.youtube.com/watch?v=VRfFNwq0KYU](https://www.youtube.com/watch?v=VRfFNwq0KYU).
+* **Usage:** Magaya created multiple resources that demonstrate how to use their software, such as, [https://www.youtube.com/watch?v=VRfFNwq0KYU](https://www.youtube.com/watch?v=VRfFNwq0KYU), and [https://www.youtube.com/watch?v=VRfFNwq0KYU](https://www.youtube.com/watch?v=VRfFNwq0KYU).
 * **Example:** Siati Express used Magaya software to handle many small packages and expedite their shipping process.
 
 ### [Sisense](https://www.sisense.com/)
 Sisense is a business intelligence company that embeds logistics into its software. The platform’s recent updates include AI analytics to assess workflow, potential risks, and more.
 * **What it offers:** This software can be helpful in visualizing the supply chain through the platform’s dashboards. 
 * **Access:** Sisense has a free trial, and paid subscriptions are available following the trial. [https://www.sisense.com/trial/](https://www.sisense.com/trial/)
-* **How to use it:** Under the analytics section, users can upload spreadsheets to create dashboards. This video provides more information [https://www.youtube.com/watch?v=v61vA-N-bRo?t=300](https://www.youtube.com/watch?v=v61vA-N-bRo?t=300). 
+* **Usage:** Under the analytics section, users can upload spreadsheets to create dashboards. This video provides more information [https://www.youtube.com/watch?v=v61vA-N-bRo?t=300](https://www.youtube.com/watch?v=v61vA-N-bRo?t=300). 
 * **Example:** Skullcandy utilized Sisense to track every metric in their business, including forecasting data, marketing information, and company budget. 
 
 ### [Blue Yonder Lumination platform](https://blueyonder.com/)
 Blue Yonder’s Luminate Logistics provides an end-to-end platform demonstrating distribution networks. Their software uses AI/ML programming to gather logistics information and recognize problems before they happen, recommend machine-based solutions, and minimize risks. 
 * **What it offers:** The software includes transportation management/modeling that offers real-time visibility into delivery times. The logistics networks and warehouse tasking and management help visualize the supply chain to help achieve levels of resiliency and lower overall costs.  
 * **Access:**To access Blue Yonder, a request form for a demo must be submitted. [https://blueyonder.com/contact-us?contactreason=product%20demonstration](https://blueyonder.com/contact-us?contactreason=product%20demonstration)
-* **How to use it:** Blue Yonder synchronizes product, inventory distribution, and shipment data to visualize supply chains. 
+* **Usage:** Blue Yonder synchronizes product, inventory distribution, and shipment data to visualize supply chains. 
 * **Example:** Michelin used Blue Yonder to view their supply chain and was able to reduce costs and improve their service.
 
 ### [Neubrain](https://www.neubrain.com/solutions/supplychain-logistics-analytics-software-solution)
 Neubrain is an all-in-one supply chain analytics solution that combines logistics and supply chain analysis into a single integrated framework. 
 * **What it offers:** This software allows users to adjust the system to highlight specific target areas such as earnings, sales, and distribution.
 * **Access:**  A live demo can be requested after completing an online form. [https://www.neubrain.com/contactus/request-live-demo](https://www.neubrain.com/contactus/request-live-demo)
-* **How to use it:** After submitting the required data, Neubrain’s software and team members ​extract relevant information to deploy new business analytics technologies and methods
+* **Usage:** After submitting the required data, Neubrain’s software and team members ​extract relevant information to deploy new business analytics technologies and methods
 * **Example:** With the help of Neubrain, the United States Army was able to implement a MAJIC system. The system provides decision-makers with the planning, analytical, and decision-making power they need to comply with new performance budgeting, forecasting, reporting, and congressional budget justification requirements.
 
 ### [Aimms](https://www.aimms.com/aimms-for-supply-chain-professionals/)
 Aimms is fueled by mathematical optimization in the back end and intuitive scenario analysis capabilities in the front end to create optimal designs and expose hidden network risks. It can evaluate changes in the business environment and recommend solutions.
 * **What it offers:** Aimms is a cloud-based program allowing a uniform method of displaying company/organization information. The software includes what-if scenarios that model hypotheticals and identify inefficiencies, opportunities, and sustainability trade-offs.
 * **Access:** An online form can be submitted to request a live demo. [https://www.aimms.com/get-a-demo/](https://www.aimms.com/get-a-demo/)
-* **How to use it:**  Users enter data that models their current supply chain and can use the software to adjust filters, run scenarios or set parameters for optimizations. A demo is available at [https://www.aimms.com/stories/aimms-network-design-demo/](https://www.aimms.com/stories/aimms-network-design-demo/)
+* **Usage:**  Users enter data that models their current supply chain and can use the software to adjust filters, run scenarios or set parameters for optimizations. A demo is available at [https://www.aimms.com/stories/aimms-network-design-demo/](https://www.aimms.com/stories/aimms-network-design-demo/)
 * **Example:** Intel used AIMMS to set up a [digital twin](https://www.aimms.com/supply-chain-digital-twin-as-a-service/) of their supply chain network at the strategic level. This helped them to visualize, understand and optimize their current supply chain. In addition, it equipped Intel for the long-term with an ‘always-ready’ digital twin that they can use to Optimize the network for current products and design the network for new product introduction. 
 
 ### [Datapine](https://www.datapine.com/logistics-analytics)
 Datapine is intended to gather information from multiple data sources and external applications. Their goal is to make data discovery simple and convenient to assess.
 * **What it offers:**The software includes four main features: an analyzer, dashboards, alarms, and reports. In regard to supply chains, dashboards can be helpful in providing visuals and serve as interactive presentations. Additionally, their analyzer creates charts and graphs to capture numerical values. 
 * **Access:** A free trial is available upon entering an email and creating a password. [https://www.datapine.com/registration/bi/](https://www.datapine.com/registration/bi/)
-* **How to use it:** Users can upload their data by selecting “connect” and entering databases, files, spreadsheets, and other formats. Users can then click “analyze” and can customize any Key Performance Indicators (KPI) that they want to observe, such as customer age, city, country, and more. Then, select save, and the information will be uploaded to a dashboard. 
+* **Usage:** Users can upload their data by selecting “connect” and entering databases, files, spreadsheets, and other formats. Users can then click “analyze” and can customize any Key Performance Indicators (KPI) that they want to observe, such as customer age, city, country, and more. Then, select save, and the information will be uploaded to a dashboard. 
 * **Example:** Kreditech uses Datapine to increase the efficiency of its internal reporting processes. According to the founder, Datapine allows efficient data collection.
 
 ### [FrieghtPOP](https://www.freightpop.com/)
@@ -109,7 +109,7 @@ FreightPOP connects a company with its business systems to optimize its logistic
 * **What it offers:** FreightPOP offers one-click carrier adding, quick-start onboarding and an efficient A TMS (Transportation Management Software) used to manage the shipping and logistics within a company. It enables companies to move shipments from the origin to the destination cost-effectively and efficiently. 
 * **Access:** A demo can be scheduled after completing an online request. 
 [https://info.freightpop.com/lp-request-a-demo?utm_campaign=logistics&utm_content=destination&utm_source=capterra&utm_source=capterra](https://info.freightpop.com/lp-request-a-demo?utm_campaign=logistics&utm_content=destination&utm_source=capterra&utm_source=capterra)
-* **How to use it:** FreightPOP connects to existing Enterprise Resource Planning systems (ERP), Warehouse Management Systems, Inventory Systems, Order Systems, and other commercial software to gather company/organization information. FrieghtPOP then gathers this data and creates an organized view.
+* **Usage:** FreightPOP connects to existing Enterprise Resource Planning systems (ERP), Warehouse Management Systems, Inventory Systems, Order Systems, and other commercial software to gather company/organization information. FrieghtPOP then gathers this data and creates an organized view.
 * **Example:** Newegg, an online retail company, reduced their shipping time by using FrieghtPOP’s TMS system.
 
 ## Object of Study: 
@@ -118,7 +118,7 @@ FreightPOP connects a company with its business systems to optimize its logistic
 Insight software is a financial planning platform. However, the program consists of many tools like Logi Analytics and Oracle SCM, which are useful for supply chain research. Specifically, Logi Analytics can help improve an understanding of supply chains by focusing on operational and production analytics. 
 * **What it offers:** Insights software integrates dashboards powered by Logi Analytics. The information displayed on these pages ranges from sales, marketing, and production. The dashboard includes maps and graphs.
 * **Access:** To access Insight software, a form is available to request a free demo. An educational plan is also available at [https://insightsoftware.com/demo/](https://insightsoftware.com/demo/).
-* **How to use it:** Through the integrated tools, Insight software can generate visualizations and dashboards after entering supply chain data. This data can be uploaded through Excel or other spreadsheet platforms. After entering this information, Insight generates dashboards based on desired categories such as sales, employees, shipments, production, and distribution.
+* **Usage:** Through the integrated tools, Insight software can generate visualizations and dashboards after entering supply chain data. This data can be uploaded through Excel or other spreadsheet platforms. After entering this information, Insight generates dashboards based on desired categories such as sales, employees, shipments, production, and distribution.
 * **Example:** Insight software offers various examples of its services. For instance, their programs are used by manufacturing companies to monitor their production, downtime, and distribution.
 
 ### [ Oracle SCM](https://www.oracle.com/scm/)
@@ -126,7 +126,7 @@ Oracle Supply Chain Management (SCM) is designed to optimize and provide logisti
 * **What it offers:** Oracle offers supply chain planning, inventory management, analytics, and logistics solutions. For example, the software can create what-if scenario modeling to optimize transportation networks and determine the best option considering the time and cost impact.
 Access: Oracle SCM can be requested by submitting a form. 
 * **Access:** Oracle SCM can be requested by submitting a form. [https://www.oracle.com/scm/#rc30log](https://www.oracle.com/scm/#rc30log)
-* **How to use it:** Oracle has an “Oracle University” feature that helps users learn how to use their software. Available at the following links [https://education.oracle.com/learn/saas-scm/pPillar_646](https://education.oracle.com/learn/saas-scm/pPillar_646)
+* **Usage:** Oracle has an “Oracle University” feature that helps users learn how to use their software. Available at the following links [https://education.oracle.com/learn/saas-scm/pPillar_646](https://education.oracle.com/learn/saas-scm/pPillar_646)
 [https://education.oracle.com/oracle-cloud-guided-learning](https://education.oracle.com/oracle-cloud-guided-learning)
 * **Example:** Mazda Motors utilized Oracle CSM to monitor their distribution centers and warehouses. With the software, they were able to reduce delivery times and shipment costs.
 
@@ -134,23 +134,71 @@ Access: Oracle SCM can be requested by submitting a form.
 ChainPoint is a secure cloud-based software platform to manage, share, and process supplier information from raw materials to finished goods. The company helps assess quality, sustainability and reduce risks or costs. 
 * **What it offers:** ChainPoint offers ​​a holistic view of the supply chain by including information about Global suppliers and industries. Furthermore, the platform enforces quality and compliance by tracking the status of certifications and audits and includes TraceMap, a supply chain mapping tool to help visualize and assess suppliers. 
 * **Access:** One can request ChainPoint’s Tracemap through their online form found at the bottom of this page [https://www.chainpoint.com/solutions/supply-chain-mapping/](https://www.chainpoint.com/solutions/supply-chain-mapping/). One can request ChainPoint’s Tracemap through their online form found at the bottom of this page. https://www.chainpoint.com/solutions/supply-chain-mapping/. The overall ChainPoint program can be requested through the contact form, [https://www.chainpoint.com/contact/](https://www.chainpoint.com/contact/).
-* **How to use it:**  Users select the option of a farmer, local trader, manufacturer, process plant, and retailer. Then they enter their company, select if the software should generate upwards or downwards, and indicate if they want to create a map or logical flow. From there, the platform will generate suppliers, and users can click on the suppliers to go further into the supply chain. More information is available in this youtube video [https://www.youtube.com/watch?v=ItY63Ldhvr8](https://www.youtube.com/watch?v=ItY63Ldhvr8).
+* **Usage:**  Users select the option of a farmer, local trader, manufacturer, process plant, and retailer. Then they enter their company, select if the software should generate upwards or downwards, and indicate if they want to create a map or logical flow. From there, the platform will generate suppliers, and users can click on the suppliers to go further into the supply chain. More information is available in this youtube video [https://www.youtube.com/watch?v=ItY63Ldhvr8](https://www.youtube.com/watch?v=ItY63Ldhvr8).
 * **Example:**  The company uses the example of a fictional chocolate retailer that wants to investigate the supply chain of its products. After entering the product and selecting “retailer,” the map generates other suppliers and farmers, and manufacturers that are utilized to make the product.
 
 ### [VoxPilot Supply Chain Analytics](https://www.voxware.com/supply-chain-analytics/)
 VoxPilot Supply Chain analytics presents real-time information that helps predict future events/risks and navigates the best action for supply issues. Moreover, this software provides diagnostic reasoning to infer the reasons behind logistical challenges, such as equipment failure and diminished worker productivity. 
 * **What it offers:** VoxPilot combines information from manufacturing through distribution to deliver real-time data that anticipate supply chain issues before they occur. The software also collects data from any source, such as sales reports, inventory, and transportation records.https://www.voxware.com/wp-content/uploads/2023/02/Voxware-VoxPilot.pdf
 * **Access:** A demo can be requested after submitting an online form. [https://www.voxware.com/get-a-demo/](https://www.voxware.com/get-a-demo/)
-* **How to use it:** After uploading data from any source (spreadsheets, specific reports, and documentation) VoxPilot processes this information to generate key aspects of the supply chain.  
+* **Usage:** After uploading data from any source (spreadsheets, specific reports, and documentation) VoxPilot processes this information to generate key aspects of the supply chain.  
 * **Example:** PUERTO RICO SUPPLIES GROUP used VoxPilot to consolidate their warehouse data and expand their overall market. The platform also provided the company with technological equipment that increased twenty percent of Puerto Rico Supplies Group’s productivity.
 
 ### [anyLogistix](https://www.anylogistix.com/)
 anyLogistic combines supply chain optimization and simulation for logistics network design, inventory, and production capacity planning. 
 * **What it offers:** anyLogistix provides network design and optimization that determines the best supply chain network configuration using the leading analytical solver, IBM ILOG CPLEX. There is also a what-if scenario dynamic simulation to address problems that cannot be solved with analytical optimization by creating detailed dynamic simulations of your supply chain.
 * **Access:** Anylogistix offers two download options. The first is a free download intended for studying and teaching. Whereas the second is for business and research purposes, users must request a pricing quote. [https://www.anylogistix.com/downloads/](https://www.anylogistix.com/downloads/)
-* **How to use it:**
+* **Usage:**
 After entering data relevant to the supply chain, such as customers, locations, and product flows, users can manipulate certain factors by clicking “generate.” Upon this selection, users can input specific scenarios like population or country. 
 * **Example:** Coca-Cola-HBC used anyLogistix to develop an optimization model. In a few hours, the company used a decision support system to test many logistics and production hypotheses strategies. As an output, Coca-Cola HBC  would get a new supply chain configuration, the required number of vehicles, and their optimal load.
+
+# Data Providers
+
+### [Trace and Traceability.org Mine tracker](https://trace-and-traceability.org/MineTracker.php)
+The Trace and Traceability.org Mine tracker (T-and-T.org mine tracker) is an open-source database of active metal mines across the globe, including lithium, cobalt, copper, lead and more. The information is gathered from public records and includes the name, location (longitude, latitude, address, country), ownership, and metals of individual mines. Mine tracker visually demonstrates production areas and contributes to the traceability of raw materials. 
+* **Access:** Webview, CSV format (optional).
+* **Usage:** Upon opening the browser, a map with drop pins (colorful markers) is displayed. Towards the bottom of the map, users can select the materials they would like to observe (ex: antimony, cobalt, tantalum, tin, etc.). Under this option, there is a search bar where users can type-specific information about the mines they would like to focus on, such as country, material, or coordinates. The database also includes a URL to Wikipedia pages and can zoom into the precise location of a mine when clicking “show on map.” 
+
+
+### [Leaflet Environmental Layers](https://publiclab.github.io/leaflet-environmental-layers/example/index.html#lat=43.00&lon=-15.64&zoom=3&layers=Standard,Telecom,Water)
+Leaflet Environmental Layers allow users to view different environmental data sources on a single unified map. Layering the various data sets, such as water, weather, and air quality reports, makes comparing and contrasting information easier. 
+* **Access:** Web View
+* **Usage:** After clicking on the layering icon (located on the upper right-hand corner of the website), users can select the data they would like to generate on the map; if more than one dataset is selected, the information will be layered. 
+
+### [Enbridge’s Service Area and Pipeline Maps](https://www.enbridgegas.com/storage-transportation/doing-business-with-us/service-area-pipeline-maps)
+Enbridge Gas is Canada’s largest natural gas storage, transmission, and distribution company based in Ontario. On their website, they share maps of various facilities and infrastructures. For instance, Enbridge includes maps of North American pipelines, Gas storage, and Distribution service centers. 
+* **Access:** Webview
+* **Usage:**Users can click the “view” button under the map they want to observe. 
+
+### []()
+* **Access:**
+* **Usage:**
+
+### []()
+* **Access:**
+* **Usage:**
+
+### []()
+* **Access:**
+* **Usage:**
+
+### []()
+* **Access:**
+* **Usage:**
+
+### []()
+* **Access:**
+* **Usage:**
+
+### []()
+* **Access:**
+* **Usage:**
+
+### []()
+* **Access:**
+* **Usage:**
+
+
 
 
 
