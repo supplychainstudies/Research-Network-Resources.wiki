@@ -99,7 +99,7 @@ Aimms is fueled by mathematical optimization in the back end and intuitive scena
 
 ### [Datapine](https://www.datapine.com/logistics-analytics)
 Datapine is intended to gather information from multiple data sources and external applications. Their goal is to make data discovery simple and convenient to assess.
-* **What it offers:**The software includes four main features: an analyzer, dashboards, alarms, and reports. In regard to supply chains, dashboards can be helpful in providing visuals and serve as interactive presentations. Additionally, their analyzer creates charts and graphs to capture numerical values. 
+* **What it offers:** The software includes four main features: an analyzer, dashboards, alarms, and reports. In regard to supply chains, dashboards can be helpful in providing visuals and serve as interactive presentations. Additionally, their analyzer creates charts and graphs to capture numerical values. 
 * **Access:** A free trial is available upon entering an email and creating a password. [https://www.datapine.com/registration/bi/](https://www.datapine.com/registration/bi/)
 * **Usage:** Users can upload their data by selecting “connect” and entering databases, files, spreadsheets, and other formats. Users can then click “analyze” and can customize any Key Performance Indicators (KPI) that they want to observe, such as customer age, city, country, and more. Then, select save, and the information will be uploaded to a dashboard. 
 * **Example:** Kreditech uses Datapine to increase the efficiency of its internal reporting processes. According to the founder, Datapine allows efficient data collection.
