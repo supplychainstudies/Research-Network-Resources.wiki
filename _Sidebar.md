@@ -1,1 +1,0 @@
-# [Digital Tools](https://github.com/supplychainstudies/Research-Network-Resources/wiki/Software,-Platforms,-Tools#digital-tools)
