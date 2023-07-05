@@ -301,12 +301,12 @@ Reddit is an online platform where users can engage in discussions, share conten
 * **Access:** Webview
 * **Usage:** For efficient use of Reddit, users can sign-up for an account by using their email address. After doing so, relevant information can be accessed through the search bar and by entering a community name using the abbreviation “r/.” For instance, “r/SpaceX” or “r/supplychain. Reddit will then display the online community and recent activity that was posted. Users can keep up to date with Reddit discussions in a particular forum by selecting “join.” Additionally, a question or comment can be made by clicking “comment” or “reply.” Reddit tutorials are available on youtube such as the following video, [https://www.youtube.com/watch?v=CUMaeH63suU](https://www.youtube.com/watch?v=CUMaeH63suU).
 
-### [Press Release]
+### [Press Release]()
 To find these documents conduct a google search- “(Insert Name of Company) Press release” Press releases are official announcements by organizations or companies to inform the media and the public about a particular event, development, or news. These announcements usually reveal a new product, launches, acquisitions, partnerships, financial results, corporate milestones/changes, and more. In particular, press releases can be helpful in logistical research as they offer valuable information about a company’s improvements, industry shifts, market trend disruptions, or significant changes in the supply chain. 
 * **Access:** Webview
 * **Usage:** Press releases are often found in a company’s Media/News section. The headline usually reveals any major announcements. The rest of the statement provides more detailed information. For example, I search for “Albemarle press release.” After clicking on the first result, I found a notable headline: "Albemarle corporation announces U.S. Lithium Mega-Flex processing facility in South Carolina.”
 
-### [Sustainability Reports]
+### [Sustainability Reports]()
 Sustainability reports can be found by conducting a Google search and entering- “(Insert Name of Company) Sustainability or Impact Report” into the search bar. An organization's sustainability report is a document that provides transparent information about its sustainability practices, performance, and impacts. It outlines the organization's efforts to integrate sustainable practices into its operations and minimize its environmental footprint.
 * **Access:** Webview, download
 * **Usage:** Companies often publish sustainability reports on their own websites. The document includes various information, including company goals, corporate logistics, suppliers, and environmental impacts. Graphs, statistical data, and supply chain maps often demonstrate Pivotal information. 
