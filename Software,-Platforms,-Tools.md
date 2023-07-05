@@ -298,7 +298,7 @@ GS1 is a global, non-profit organization that develops and maintains standards f
 * **Access:** Webview 
 * **Usage:** On the website’s header, there is a section labeled services where users can learn more about the GS1 barcodes by selecting “check digital calculator” or “[Who owns this barcode](https://gepir.gs1.org/index.php/search-by-gtin)?”. The website will generate product information after entering certain numbers (The last digit of a barcode or the Global Trade Item Number).
 
-### [OpenCorporates](https://opencorporates.com/
+### [OpenCorporates](https://opencorporates.com/)
 Description: OpenCorporates is a database and search platform that provides information on companies and corporate entities worldwide. It aims to create transparency and access to corporate data, including company details, directors, shareholders, corporate relationships, and legal filings.
 * **Access:** Web view.
 * **Usage:** On the homepage, there is a search bar where users can enter the company they are investigating and the jurisdiction (country) they want to focus on. OpenCorpoates will provide a results list, and users can select the company they want to view. The database will provide detailed information by selecting a particular company, including corporate relationships, directors, shareholders, and legal filings.
