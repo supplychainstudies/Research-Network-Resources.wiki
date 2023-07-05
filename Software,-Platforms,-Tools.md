@@ -199,9 +199,9 @@ ImportYeti is an online platform that provides global import data and insights t
 * **Usage:** After using the provided link, users can sign-up for an Import Yeti account using their email address. Once logged in, the search bar can type in the name of the company being investigated. After clicking the magnifying glass icon, the website will provide basic information about the company, such as the address, total sea shipments, and the most recent shipment. Scrolling down displays more data, including suppliers, product breakdowns, sea shipments, and imports. Under “product description,” users can find bills of lading. 
 
 ### [Vessel Tracker](https://www.vesseltracker.com/)
-Vesseltracker provides global AIS vessel movements and maritime information services. The company aims to bring higher transparency and clarity into the industry through in-depth information on vessel characteristics, specifications, and ownership/management details. Their database includes over a million vessel/port images, real-time or historical data, alerts on vessel status via email or SMS, and up-to-date information on vessels' expected, arrived, or departed status. 
+Vessel Tracker provides global AIS vessel movements and maritime information services. The company aims to bring higher transparency and clarity into the industry through in-depth information on vessel characteristics, specifications, and ownership/management details. Their database includes over a million vessel/port images, real-time or historical data, alerts on vessel status via email or SMS, and up-to-date information on vessels' expected, arrived, or departed status. 
 * **Access:** Webview, paid subscriptions available. 
-* **Usage:** On the site header, there is a section labeled vessels and ports. Users can select either or to view the name and type of vessels, their last seen location, and the UN/LOCODE. Under products, users can also contact Vessel Tracker for additional paid services. ]()
+* **Usage:** On the site header, there is a section labeled vessels and ports. Users can select either or to view the name and type of vessels, their last seen location, and the UN/LOCODE. Under products, users can also contact Vessel Tracker for additional paid services.
 
 ### [Ship Finder](https://shipfinder.co/)
 Ship finder uses an Automatic Identification System (AIS) to broadcast the position of ships via radio signals. The data is then uploaded to the company’s internet servers, including the location of ships, type of vessel (cargo, passenger, etc.), speed, and their estimated arrival time. 
@@ -273,7 +273,7 @@ The NATO Archives is a collection of historical documents, records, and resource
 * **Access:** Webview
 * **Usage:** The archives cover many subjects, including NATO's founding, historical events, military operations, partnerships, and more. The search function on the website can be used to find specific documents, speeches, reports, or other materials. This feature allows users to narrow their search by keyword, date range, document type, and language. The website then generates a list of results that can be accessed in various formats, such as PDF files, audio recordings, photographs, and videos. 
 
-### [UN Comtrade Database])(https://comtradeplus.un.org/)
+### [UN Comtrade Database](https://comtradeplus.un.org/)
 UN Comtrade is an international trade database developed by the United Nations Statistics Division. It provides comprehensive trade data covering various merchandise goods for over 200 countries and territories. The database contains detailed information on the value, quantity, and unit price of goods traded between countries. 
 * **Access:** Webview
 * **Usage:** On the homepage, users can choose the desired country, commodity, year, and other criteria to customize their search. Then by selecting the “preview” button, the database will generate a table with the requested trade data, including the value, quantity, and unit price of the traded goods. The data can be refined by selecting variables such as trade flows (import/exports). 
