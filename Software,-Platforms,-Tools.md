@@ -194,22 +194,22 @@ This map consists of Medieval Trade routes in Europe, Asia, and Africa in the 11
 ### [Manufacturing maps (Web-based search: “object/industry of interest” manufacturing map]
 To find supply chain information, it is helpful to observe existing manufacturing maps. These visuals can include vital data such as the location of facilities, the number of employees, the flow of materials, warehouses, and distribution centers.
 * **Access:** Webview
-* **Usage:**As an example, I searched for the Nike Manufacturing map, and the first result was https://manufacturingmap.nikeinc.com/#. This map included various Nike factories, the number of employees, and their average age and gender. For a secondary example, I typed in “airplane manufacturing map" and found the [Airplane Manufacturers (Manned) Map](https://www.google.com/maps/d/u/0/viewer?mid=1XiWfXDKyr-k5mp6OKhsQ9zKgcSCrMq7l&ll=37.948622668219095%2C-97.96038925000002&z=4.).
+* **Usage:** As an example, I searched for the Nike Manufacturing map, and the first result was https://manufacturingmap.nikeinc.com/#. This map included various Nike factories, the number of employees, and their average age and gender. For a secondary example, I typed in “airplane manufacturing map" and found the [Airplane Manufacturers (Manned) Map](https://www.google.com/maps/d/u/0/viewer?mid=1XiWfXDKyr-k5mp6OKhsQ9zKgcSCrMq7l&ll=37.948622668219095%2C-97.96038925000002&z=4.).
 
 ### [Craft](https://craft.co/)
 Craft is a business data and insights platform that provides comprehensive information about companies across various industries. It offers a wide range of data, including company profiles, financials, key personnel, news articles, and more, to help researchers gain insights into businesses worldwide. Researchers can Identify and evaluate potential suppliers, partners, or competitors, assess the financial stability, stay updated on industry news and trends to anticipate market changes and disruptions, analyze company profiles, and access contact.
 * **Access:** Webview
-* **Usage:**For supply chain research, Craft can be useful in becoming familiar with the industry or company that is being investigated. For instance, Craft has a search bar labeled “search for companies,” in which I entered “Adidas.” After clicking “view company,” I was redirected to a page with the company’s information, such as key people, factories, retail locations, financials, and competitors.
+* **Usage:** For supply chain research, Craft can be useful in becoming familiar with the industry or company that is being investigated. For instance, Craft has a search bar labeled “search for companies,” in which I entered “Adidas.” After clicking “view company,” I was redirected to a page with the company’s information, such as key people, factories, retail locations, financials, and competitors.
 
 ### [Exposing the invisible “The Kit”](https://kit.exposingtheinvisible.org/en/thekit.html#what-is-the-kit)
 The Kit is a collection of practical and investigative tools designed to support activists, journalists, and researchers in their efforts to expose hidden information, uncover networks of power, and challenge narratives. The Kit provides guidance on various investigative techniques, including data gathering, data analysis, mapping, visualization, and storytelling. It offers step-by-step instructions, case studies, and examples to help users navigate complex issues. 
-* **Access:**Webview
-* **Usage:**“The Kit” has immense resources that can be especially useful in supply chain investigations. The triple bar icon has specific categories that users can utilize according to their needs, such as investigation essentials, methods, digging deeper, and fieldwork. At the bottom of every article, “The Kit” highlights articles, guides, tools, databases, and a glossary. 
+* **Access:** Webview
+* **Usage:** “The Kit” has immense resources that can be especially useful in supply chain investigations. The triple bar icon has specific categories that users can utilize according to their needs, such as investigation essentials, methods, digging deeper, and fieldwork. At the bottom of every article, “The Kit” highlights articles, guides, tools, databases, and a glossary. 
 
 ### [Organized Crime and Corruption Reporting Project ID _OCCRP_](https://id.occrp.org/)
 The OCCRP is an international association of investigative journalists and media organizations exposing organized crime, corruption, and wrongdoing. OCCRP ID is a reference point or identifier for companies, individuals, or properties mentioned in the OCCRP's investigative reports and datasets. It helps to establish connections and relationships between different entities, enabling more comprehensive analysis and research into complex networks and supply chains.
 * **Access:** Webview
-* **Usage:** [After encountering OCCRP ID’s homepage, Users can scroll down to the “Find Online Resources” section and click the “Browse Sources” options. Once directed to the catalogue of the research database, users can select the region, country, and type (corporate, government, trade, transport, etc.) of information they would like to view.]
+* **Usage:** After encountering OCCRP ID’s homepage, Users can scroll down to the “Find Online Resources” section and click the “Browse Sources” options. Once directed to the catalogue of the research database, users can select the region, country, and type (corporate, government, trade, transport, etc.) of information they would like to view.
 
 ### []()
 * **Access:**
