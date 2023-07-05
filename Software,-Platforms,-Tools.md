@@ -170,9 +170,46 @@ Enbridge Gas is Canada’s largest natural gas storage, transmission, and distri
 * **Access:** Webview
 * **Usage:**Users can click the “view” button under the map they want to observe. 
 
-### []()
-* **Access:**
-* **Usage:**
+### [MarineTraffic](https://www.marinetraffic.com/en/ais/home/centerx:-12.0/centery:24.8/zoom:4)
+MarineTraffic is a maritime analytics provider that shares the real-time movements of ships, lighthouses, harbors, and ports.
+* **Access:** Web view. Certain information is locked. However, they offer a subscription plan to unlock these features.
+* **Usage:** After following the link, there is a live map of the location of vessels. When selecting an individual vessel, the name and destination of the ship appears. The “Explore” tab (located at the top of the website) can be helpful for specific information on ports, ships, and harbors.  
+
+
+### [National Rail Network Map](https://stb.maps.arcgis.com/home/webmap/viewer.html?webmap=96ec03e4fc8546bd8a864e39a2c3fc41)
+The National Rail Network Map shows the extent, location, and ownership of rail lines (passenger and freight) in the United States. For example, Amtrak lines, Kansas City Southern Railway, BNSF Railway, Union Pacific Railroad, etc. 
+* **Access:**Web View
+* **Usage:** On the main page of the Map, under the details section, users can select the specific rail lines they want to include on the Map. Selecting “Legend” allows for a more clear view of the map. 
+
+### [North American Crude by Rail](http://priceofoil.org/rail-map/)
+This map displays the major routes and terminals for transporting crude oil by rail in the United States and Canada. Oil Change International compiled a list of crude-by-rail terminals at each point of the transport process: upstream (at the source of oil production), Midstream (transport points including trains, pipelines, and trucks), and Downstream (at the final destination). The information within the database was gathered by reviewing industry publications that included details about rail terminals, their location, capacity, company ownership, and more.
+* **Access:** Webview and CSV
+* **Usage:** Upon opening the link, the site automatically demonstrates all the railroads, status, and facility types in the database. Users can select the options they want to remove from the map for specific information. Users can also pick between a map or satellite view on the upper left. 
+
+### [Map of Medieval Trade Routes](https://merchantmachine.co.uk/medieval-trade-routes/)
+This map consists of Medieval Trade routes in Europe, Asia, and Africa in the 11th and 12th centuries. It includes major and minor locations, land routes, sea routes, canals, and roads.
+* **Access:** Webview 
+* **Usage:** Users can click on the map, where they will be prompted to easyzoom.com, which allows for a clear and zoomed-in view of the map. 
+
+### [Manufacturing maps (Web-based search: “object/industry of interest” manufacturing map]
+To find supply chain information, it is helpful to observe existing manufacturing maps. These visuals can include vital data such as the location of facilities, the number of employees, the flow of materials, warehouses, and distribution centers.
+* **Access:** Webview
+* **Usage:**As an example, I searched for the Nike Manufacturing map, and the first result was https://manufacturingmap.nikeinc.com/#. This map included various Nike factories, the number of employees, and their average age and gender. For a secondary example, I typed in “airplane manufacturing map" and found the [Airplane Manufacturers (Manned) Map](https://www.google.com/maps/d/u/0/viewer?mid=1XiWfXDKyr-k5mp6OKhsQ9zKgcSCrMq7l&ll=37.948622668219095%2C-97.96038925000002&z=4.).
+
+### [Craft](https://craft.co/)
+Craft is a business data and insights platform that provides comprehensive information about companies across various industries. It offers a wide range of data, including company profiles, financials, key personnel, news articles, and more, to help researchers gain insights into businesses worldwide. Researchers can Identify and evaluate potential suppliers, partners, or competitors, assess the financial stability, stay updated on industry news and trends to anticipate market changes and disruptions, analyze company profiles, and access contact.
+* **Access:** Webview
+* **Usage:**For supply chain research, Craft can be useful in becoming familiar with the industry or company that is being investigated. For instance, Craft has a search bar labeled “search for companies,” in which I entered “Adidas.” After clicking “view company,” I was redirected to a page with the company’s information, such as key people, factories, retail locations, financials, and competitors.
+
+### [Exposing the invisible “The Kit”](https://kit.exposingtheinvisible.org/en/thekit.html#what-is-the-kit)
+The Kit is a collection of practical and investigative tools designed to support activists, journalists, and researchers in their efforts to expose hidden information, uncover networks of power, and challenge narratives. The Kit provides guidance on various investigative techniques, including data gathering, data analysis, mapping, visualization, and storytelling. It offers step-by-step instructions, case studies, and examples to help users navigate complex issues. 
+* **Access:**Webview
+* **Usage:**“The Kit” has immense resources that can be especially useful in supply chain investigations. The triple bar icon has specific categories that users can utilize according to their needs, such as investigation essentials, methods, digging deeper, and fieldwork. At the bottom of every article, “The Kit” highlights articles, guides, tools, databases, and a glossary. 
+
+### [Organized Crime and Corruption Reporting Project ID _OCCRP_](https://id.occrp.org/)
+The OCCRP is an international association of investigative journalists and media organizations exposing organized crime, corruption, and wrongdoing. OCCRP ID is a reference point or identifier for companies, individuals, or properties mentioned in the OCCRP's investigative reports and datasets. It helps to establish connections and relationships between different entities, enabling more comprehensive analysis and research into complex networks and supply chains.
+* **Access:** Webview
+* **Usage:** [After encountering OCCRP ID’s homepage, Users can scroll down to the “Find Online Resources” section and click the “Browse Sources” options. Once directed to the catalogue of the research database, users can select the region, country, and type (corporate, government, trade, transport, etc.) of information they would like to view.]
 
 ### []()
 * **Access:**
