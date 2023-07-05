@@ -191,8 +191,8 @@ This map consists of Medieval Trade routes in Europe, Asia, and Africa in the 11
 * **Access:** Webview 
 * **Usage:** Users can click on the map, where they will be prompted to easyzoom.com, which allows for a clear and zoomed-in view of the map. 
 
-### [Manufacturing maps (Web-based search: “object/industry of interest” manufacturing map]
-To find supply chain information, it is helpful to observe existing manufacturing maps. These visuals can include vital data such as the location of facilities, the number of employees, the flow of materials, warehouses, and distribution centers.
+### [Manufacturing maps]
+To find supply chain information, it is helpful to observe existing manufacturing maps. These can be found by making a google search for  “object/industry of interest” manufacturing map. Visuals can include vital data such as the location of facilities, the number of employees, the flow of materials, warehouses, and distribution centers.
 * **Access:** Webview
 * **Usage:** As an example, I searched for the Nike Manufacturing map, and the first result was https://manufacturingmap.nikeinc.com/#. This map included various Nike factories, the number of employees, and their average age and gender. For a secondary example, I typed in “airplane manufacturing map" and found the [Airplane Manufacturers (Manned) Map](https://www.google.com/maps/d/u/0/viewer?mid=1XiWfXDKyr-k5mp6OKhsQ9zKgcSCrMq7l&ll=37.948622668219095%2C-97.96038925000002&z=4.).
 
