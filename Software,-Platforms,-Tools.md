@@ -168,7 +168,7 @@ Leaflet Environmental Layers allow users to view different environmental data so
 ### [Enbridge’s Service Area and Pipeline Maps](https://www.enbridgegas.com/storage-transportation/doing-business-with-us/service-area-pipeline-maps)
 Enbridge Gas is Canada’s largest natural gas storage, transmission, and distribution company based in Ontario. On their website, they share maps of various facilities and infrastructures. For instance, Enbridge includes maps of North American pipelines, Gas storage, and Distribution service centers. 
 * **Access:** Webview
-* **Usage:**Users can click the “view” button under the map they want to observe. 
+* **Usage:** Users can click the “view” button under the map they want to observe. 
 
 ### [MarineTraffic](https://www.marinetraffic.com/en/ais/home/centerx:-12.0/centery:24.8/zoom:4)
 MarineTraffic is a maritime analytics provider that shares the real-time movements of ships, lighthouses, harbors, and ports.
@@ -178,7 +178,7 @@ MarineTraffic is a maritime analytics provider that shares the real-time movemen
 
 ### [National Rail Network Map](https://stb.maps.arcgis.com/home/webmap/viewer.html?webmap=96ec03e4fc8546bd8a864e39a2c3fc41)
 The National Rail Network Map shows the extent, location, and ownership of rail lines (passenger and freight) in the United States. For example, Amtrak lines, Kansas City Southern Railway, BNSF Railway, Union Pacific Railroad, etc. 
-* **Access:**Web View
+* **Access:** Web View
 * **Usage:** On the main page of the Map, under the details section, users can select the specific rail lines they want to include on the Map. Selecting “Legend” allows for a more clear view of the map. 
 
 ### [North American Crude by Rail](http://priceofoil.org/rail-map/)
